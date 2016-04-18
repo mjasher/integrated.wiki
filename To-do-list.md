@@ -23,6 +23,9 @@ Start working on GIS interface to
 Start writing container classes
 
 Known inputs
+
+1. Dam volume
+
 1. Dam volume
 2. 6 week SW forecast inflow to Eppalock
 3. Supplement and trade-ins
